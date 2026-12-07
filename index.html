@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>N Hemanth Reddy — Software Engineer I | Agentic AI &amp; ML Systems</title>
+  <meta
+    name="description"
+    content="Portfolio of N Hemanth Reddy — Software Engineer I at MAQ Software, IIIT Guwahati CSE graduate specializing in Multi-Agent AI Systems, LangGraph, MCP Servers, Machine Learning, and Full-Stack Engineering."
+  />
+  <meta name="theme-color" content="#070b14" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Ambient Background Layers -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-bg__orb ambient-bg__orb--one"></div>
+    <div class="ambient-bg__orb ambient-bg__orb--two"></div>
+    <div class="ambient-bg__grid"></div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a href="#hero" class="brand" aria-label="N Hemanth Reddy Home">
+        <span class="brand__mark" aria-hidden="true">HR</span>
+        <span class="brand__text">
+          <span class="brand__name">N Hemanth Reddy</span>
+          <span class="brand__role">Software Engineer I</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="primaryNav" aria-label="Primary Navigation">
+        <a href="#experience" class="nav__link">Experience</a>
+        <a href="#projects" class="nav__link">Projects</a>
+        <a href="#skills" class="nav__link">Skills</a>
+        <a href="#credentials" class="nav__link">Education &amp; Certs</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Toggle color theme"
+          title="Toggle Light / Dark theme"
+        >
+          <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="./resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--outline header-resume-btn">
+          <span>Resume</span>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7M7 7h10v10"></path>
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+        <a href="#experience" class="mobile-drawer__link">Experience</a>
+        <a href="#projects" class="mobile-drawer__link">Projects</a>
+        <a href="#skills" class="mobile-drawer__link">Skills</a>
+        <a href="#credentials" class="mobile-drawer__link">Education &amp; Certs</a>
+        <a href="#contact" class="mobile-drawer__link">Contact</a>
+        <a href="./resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--primary mobile-drawer__cta">
+          Open Resume PDF
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <canvas class="hero__canvas" id="agentNetworkCanvas" aria-hidden="true"></canvas>
+
+      <div class="container hero__layout">
+        <div class="hero__content">
+          <div class="status-pill reveal" data-delay="0">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            <span>Software Engineer I @ MAQ Software &middot; Hyderabad, India</span>
+          </div>
+
+          <h1 class="hero__title reveal" data-delay="80">
+            Engineering <span class="gradient-text">Autonomous Multi-Agent</span> &amp; Applied AI Systems.
+          </h1>
+
+          <p class="hero__subtitle reveal" data-delay="160">
+            I&rsquo;m <strong>N Hemanth Reddy</strong>, a Computer Science graduate from
+            <strong>IIIT Guwahati</strong> building production agentic AI pipelines, MCP server tooling,
+            real-time data platforms, and deep learning architectures that turn complex workflows into
+            automated, measurable impact.
+          </p>
+
+          <div class="hero__actions reveal" data-delay="240">
+            <a href="#experience" class="btn btn--primary">
+              <span>Explore Experience</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#projects" class="btn btn--secondary">
+              <span>View Projects</span>
+            </a>
+            <a href="./resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <path d="M14 2v6h6M12 18v-6M9 15l3 3 3-3"></path>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero__socials reveal" data-delay="320">
+            <a href="https://github.com/Hemanth-Reddy-hue" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/hemanth-reddy-ba945825a/" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <button type="button" class="social-chip" data-copy="reddyhemanth261@gmail.com">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>reddyhemanth261@gmail.com</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Hero Right: Live System Spec Card -->
+        <aside class="hero__card spotlight-card reveal" data-delay="200" aria-label="Engineer Snapshot">
+          <div class="terminal-card__header">
+            <div class="terminal-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="terminal-card__title">hemanth.profile.json</span>
+            <span class="terminal-card__badge">ONLINE</span>
+          </div>
+
+          <div class="terminal-card__body">
+            <div class="spec-row">
+              <span class="spec-row__key">current_role</span>
+              <span class="spec-row__val spec-row__val--accent">Software Engineer I @ MAQ Software</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-row__key">education</span>
+              <span class="spec-row__val">B.Tech CSE, IIIT Guwahati (2022–2026)</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-row__key">focus_areas</span>
+              <span class="spec-row__val">Multi-Agent AI, LangGraph, MCP, ML/DL</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-row__key">location</span>
+              <span class="spec-row__val">Hyderabad, India</span>
+            </div>
+
+            <div class="hero-pipeline" aria-label="Current Agentic AI Pipeline Focus">
+              <p class="hero-pipeline__label">ACTIVE SYSTEM TOPOLOGY</p>
+              <div class="hero-pipeline__nodes">
+                <div class="pipe-node">
+                  <span class="pipe-node__tag">01</span>
+                  <span class="pipe-node__text">Metadata Extractor</span>
+                </div>
+                <span class="pipe-arrow" aria-hidden="true">&rarr;</span>
+                <div class="pipe-node pipe-node--active">
+                  <span class="pipe-node__tag">02</span>
+                  <span class="pipe-node__text">LangGraph + MCP</span>
+                </div>
+                <span class="pipe-arrow" aria-hidden="true">&rarr;</span>
+                <div class="pipe-node">
+                  <span class="pipe-node__tag">03</span>
+                  <span class="pipe-node__text">Visual QA &amp; Fabric</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Impact Metrics Strip -->
+      <div class="container metrics-strip reveal" data-delay="360">
+        <div class="metric-card spotlight-card">
+          <div class="metric-card__value">
+            <span class="counter" data-target="90" data-suffix="%+">90%+</span>
+          </div>
+          <div class="metric-card__label">Visual &amp; Field Mapping Accuracy</div>
+          <div class="metric-card__sub">Tableau &rarr; Power BI Agentic QA</div>
+        </div>
+
+        <div class="metric-card spotlight-card">
+          <div class="metric-card__value">
+            <span class="counter" data-target="80" data-suffix="%+">80%+</span>
+          </div>
+          <div class="metric-card__label">End-to-End Report Automation</div>
+          <div class="metric-card__sub">60%+ on Complex BI Workbooks</div>
+        </div>
+
+        <div class="metric-card spotlight-card">
+          <div class="metric-card__value">
+            <span class="counter" data-target="50" data-suffix="+">50+</span>
+          </div>
+          <div class="metric-card__label">Store Locations Scaled</div>
+          <div class="metric-card__sub">Real-Time Azure Databricks Medallion</div>
+        </div>
+
+        <div class="metric-card spotlight-card">
+          <div class="metric-card__value">
+            <span class="counter" data-target="800" data-suffix="+">800+</span>
+          </div>
+          <div class="metric-card__label">LeetCode DSA Problems</div>
+          <div class="metric-card__sub">Algorithms &amp; System Foundations</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 // Career Trajectory</span>
+          <h2 class="section-title">Professional Experience</h2>
+          <p class="section-desc">
+            Building production multi-agent AI migration systems and real-time enterprise data platforms at
+            <a href="https://www.maqsoftware.com" target="_blank" rel="noopener noreferrer" class="inline-link">MAQ Software</a>.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Role 1: Software Engineer I -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-marker__dot timeline-marker__dot--live"></span>
+            </div>
+
+            <div class="exp-card spotlight-card">
+              <div class="exp-card__header">
+                <div>
+                  <div class="exp-card__meta-top">
+                    <span class="badge badge--live">Current Role</span>
+                    <span class="exp-card__period">July 2026 &ndash; Present</span>
+                  </div>
+                  <h3 class="exp-card__role">Software Engineer I</h3>
+                  <p class="exp-card__company">
+                    <a href="https://www.maqsoftware.com" target="_blank" rel="noopener noreferrer">MAQ Software</a>
+                    <span aria-hidden="true">&middot;</span>
+                    <span>Hyderabad, India</span>
+                  </p>
+                </div>
+                <div class="exp-card__highlights-mini">
+                  <div class="mini-stat">
+                    <strong>70%+</strong>
+                    <span>DAX Accuracy</span>
+                  </div>
+                  <div class="mini-stat">
+                    <strong>90%+</strong>
+                    <span>Visual Mapping</span>
+                  </div>
+                  <div class="mini-stat">
+                    <strong>80%+</strong>
+                    <span>Report Automation</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Interactive Architecture Flow for SWE I -->
+              <div class="arch-flow" aria-label="Tableau to Power BI Migration Architecture">
+                <div class="arch-flow__step">
+                  <span class="arch-flow__num">1</span>
+                  <span>Tableau Metadata &amp; LOD Extraction</span>
+                </div>
+                <span class="arch-flow__sep" aria-hidden="true">&rarr;</span>
+                <div class="arch-flow__step">
+                  <span class="arch-flow__num">2</span>
+                  <span>MCP Tools &amp; Validated DAX Generation</span>
+                </div>
+                <span class="arch-flow__sep" aria-hidden="true">&rarr;</span>
+                <div class="arch-flow__step">
+                  <span class="arch-flow__num">3</span>
+                  <span>Automated Layout &amp; Visual Mapping</span>
+                </div>
+                <span class="arch-flow__sep" aria-hidden="true">&rarr;</span>
+                <div class="arch-flow__step">
+                  <span class="arch-flow__num">4</span>
+                  <span>Agentic Visual QA &rarr; Microsoft Fabric</span>
+                </div>
+              </div>
+
+              <ul class="exp-card__bullets">
+                <li>
+                  Developing an <strong>agentic multi-agent AI system</strong> that automates Tableau to Power BI
+                  migration end-to-end, covering metadata extraction, semantic model generation, and automated
+                  report creation across 2 BI platforms.
+                </li>
+                <li>
+                  Converting Tableau calculated fields and LOD expressions into validated DAX measures with
+                  <strong>70%+ conversion accuracy</strong>, exposing <strong>MCP server tools</strong> to AI agents
+                  for autonomous semantic model operations, relationship management, and DAX deployment.
+                </li>
+                <li>
+                  Reconstructing Power BI dashboards through automated visual mapping and layout generation from
+                  extracted metadata, achieving <strong>90%+ accuracy</strong> in visual type and field mapping, with
+                  <strong>agentic QA workflows</strong> performing visual-level comparison against source Tableau
+                  dashboards to detect and resolve discrepancies.
+                </li>
+                <li>
+                  Achieved <strong>80%+ automation</strong> on simple-to-medium complexity reports and
+                  <strong>60%+ on complex reports</strong>, publishing production outputs to
+                  <strong>Microsoft Fabric</strong> workspaces.
+                </li>
+              </ul>
+
+              <div class="tag-list">
+                <span class="tag">Python</span>
+                <span class="tag">LangChain</span>
+                <span class="tag">LangGraph</span>
+                <span class="tag">Playwright</span>
+                <span class="tag">MCP Servers</span>
+                <span class="tag">REST APIs</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">Tableau</span>
+                <span class="tag">Power BI</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 2: Associate Software Engineer -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-marker__dot"></span>
+            </div>
+
+            <div class="exp-card spotlight-card">
+              <div class="exp-card__header">
+                <div>
+                  <div class="exp-card__meta-top">
+                    <span class="badge">Full-Time</span>
+                    <span class="exp-card__period">Jan 2026 &ndash; July 2026</span>
+                  </div>
+                  <h3 class="exp-card__role">Associate Software Engineer</h3>
+                  <p class="exp-card__company">
+                    <a href="https://www.maqsoftware.com" target="_blank" rel="noopener noreferrer">MAQ Software</a>
+                    <span aria-hidden="true">&middot;</span>
+                    <span>Noida, India</span>
+                  </p>
+                </div>
+                <div class="exp-card__highlights-mini">
+                  <div class="mini-stat">
+                    <strong>50+</strong>
+                    <span>Store Locations</span>
+                  </div>
+                  <div class="mini-stat">
+                    <strong>-35%</strong>
+                    <span>Delivery Delays</span>
+                  </div>
+                  <div class="mini-stat">
+                    <strong>-40%</strong>
+                    <span>Manual Effort</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 4 Core Modules Strip -->
+              <div class="arch-flow" aria-label="Smart Store Platform Modules">
+                <div class="arch-flow__step">
+                  <span class="arch-flow__num">A</span>
+                  <span>Inventory Tracking</span>
+                </div>
+                <span class="arch-flow__sep" aria-hidden="true">&bull;</span>
+                <div class="arch-flow__step">
+                  <span class="arch-flow__num">B</span>
+                  <span>Demand Forecasting</span>
+                </div>
+                <span class="arch-flow__sep" aria-hidden="true">&bull;</span>
+                <div class="arch-flow__step">
+                  <span class="arch-flow__num">C</span>
+                  <span>Staff Scheduling</span>
+                </div>
+                <span class="arch-flow__sep" aria-hidden="true">&bull;</span>
+                <div class="arch-flow__step">
+                  <span class="arch-flow__num">D</span>
+                  <span>Supply Chain Routing</span>
+                </div>
+              </div>
+
+              <ul class="exp-card__bullets">
+                <li>
+                  Architected and delivered an <strong>AI-driven smart store management platform</strong> unifying
+                  4 core modules &mdash; inventory tracking, demand forecasting, staff scheduling, and supply chain
+                  routing &mdash; using <strong>Medallion architecture on Azure Databricks</strong>, scaling data
+                  preprocessing to support <strong>50+ store locations</strong> in real time.
+                </li>
+                <li>
+                  Engineered demand forecasting and route optimization logic using real-time weather, traffic, and
+                  online review data, building automated alerting workflows that cut
+                  <strong>delivery-delay incidents by 35%</strong> and reduced
+                  <strong>manual coordination effort by 40%</strong> across store operations.
+                </li>
+              </ul>
+
+              <div class="tag-list">
+                <span class="tag">Python</span>
+                <span class="tag">Agentic AI</span>
+                <span class="tag">Machine Learning</span>
+                <span class="tag">NLP</span>
+                <span class="tag">Azure Databricks</span>
+                <span class="tag">REST APIs</span>
+                <span class="tag">ReactJs</span>
+                <span class="tag">FastAPI</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 // Applied Engineering</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-desc">
+            Deep technical builds spanning multi-agent LLM orchestration, vector memory retrieval, and
+            spatio-temporal biomedical deep learning.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: AI Trading Debate System -->
+          <article class="project-card spotlight-card reveal">
+            <div class="project-card__top">
+              <span class="project-card__date">Jan 2025 &ndash; Apr 2025</span>
+              <span class="badge badge--accent">Multi-Agent LLM</span>
+            </div>
+
+            <h3 class="project-card__title">AI Trading Debate System</h3>
+            <p class="project-card__summary">
+              Multi-agent AI trading platform coordinating 9 specialized agents through an LLM-based debate
+              framework and confidence scoring to generate explainable Buy/Sell/Hold recommendations.
+            </p>
+
+            <div class="project-visual">
+              <div class="agent-cluster" aria-label="9-Agent Debate Architecture">
+                <div class="agent-pill">Market Agent</div>
+                <div class="agent-pill">Sentiment Agent</div>
+                <div class="agent-pill">News Agent</div>
+                <div class="agent-pill">Risk Agent</div>
+                <div class="agent-pill agent-pill--core">9-Agent Debate &amp; Confidence Scorer</div>
+              </div>
+            </div>
+
+            <ul class="project-card__bullets">
+              <li>
+                Built with <strong>LangGraph</strong> to coordinate <strong>9 specialized agents</strong> (market,
+                sentiment, news, risk) with an LLM-based debate framework and confidence scoring for explainable
+                Buy/Sell/Hold decisions.
+              </li>
+              <li>
+                Integrated financial APIs with <strong>FAISS</strong> and <strong>ChromaDB</strong> for contextual
+                memory and NLP-driven sentiment analysis, cutting redundant data retrieval by
+                <strong>30%</strong> across iterative decision cycles.
+              </li>
+            </ul>
+
+            <div class="project-card__footer">
+              <div class="tag-list">
+                <span class="tag">LangGraph</span>
+                <span class="tag">LangChain</span>
+                <span class="tag">FAISS</span>
+                <span class="tag">ChromaDB</span>
+                <span class="tag">Python</span>
+                <span class="tag">NLP</span>
+              </div>
+              <button
+                type="button"
+                class="btn btn--sm btn--outline project-inspect-btn"
+                data-project="trading"
+              >
+                <span>Architecture</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2: Emotion Recognition using EEG Signals -->
+          <article class="project-card spotlight-card reveal">
+            <div class="project-card__top">
+              <span class="project-card__date">Aug 2024 &ndash; Dec 2024</span>
+              <span class="badge badge--emerald">Spatio-Temporal DL</span>
+            </div>
+
+            <h3 class="project-card__title">Emotion Recognition using EEG Signals</h3>
+            <p class="project-card__summary">
+              End-to-end EEG signal processing and spatio-temporal GCN+LSTM architecture on the DEAP dataset,
+              capturing spatial brain connectivity and temporal signal dynamics.
+            </p>
+
+            <div class="project-visual">
+              <div class="eeg-bars" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div class="eeg-metrics-row">
+                <div><strong>94%</strong><span>Subject-Dependent</span></div>
+                <div><strong>75%</strong><span>Cross-Subject</span></div>
+                <div><strong>+8% / +12%</strong><span>vs CNN / SVM</span></div>
+              </div>
+            </div>
+
+            <ul class="project-card__bullets">
+              <li>
+                Engineered an EEG signal processing pipeline on the <strong>DEAP dataset</strong> using
+                <strong>FFT-based feature extraction</strong> for emotion classification.
+              </li>
+              <li>
+                Designed a spatio-temporal <strong>GCN + LSTM</strong> model to capture spatial brain connectivity
+                and temporal EEG dynamics.
+              </li>
+              <li>
+                Achieved <strong>94% subject-dependent</strong> and <strong>75% cross-subject</strong> accuracy,
+                outperforming CNN and SVM baselines by <strong>8% / 12%</strong>.
+              </li>
+            </ul>
+
+            <div class="project-card__footer">
+              <div class="tag-list">
+                <span class="tag">GCN</span>
+                <span class="tag">LSTM</span>
+                <span class="tag">TensorFlow</span>
+                <span class="tag">FFT</span>
+                <span class="tag">Python</span>
+              </div>
+              <button
+                type="button"
+                class="btn btn--sm btn--outline project-inspect-btn"
+                data-project="eeg"
+              >
+                <span>Architecture</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path>
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 // Technical Stack</span>
+          <h2 class="section-title">Skills &amp; Core Competencies</h2>
+          <p class="section-desc">
+            A full-stack engineering and AI toolkit backed by strong CS fundamentals and 800+ solved LeetCode problems.
+          </p>
+        </div>
+
+        <div class="skills-toolbar reveal" role="tablist" aria-label="Skill category filter">
+          <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">All Domains</button>
+          <button type="button" class="filter-pill" data-filter="languages" role="tab" aria-selected="false">Languages</button>
+          <button type="button" class="filter-pill" data-filter="frameworks" role="tab" aria-selected="false">Frameworks &amp; Data</button>
+          <button type="button" class="filter-pill" data-filter="cloud" role="tab" aria-selected="false">Cloud, DB &amp; DevOps</button>
+          <button type="button" class="filter-pill" data-filter="fundamentals" role="tab" aria-selected="false">AI &amp; CS Fundamentals</button>
+          <button type="button" class="filter-pill" data-filter="dsa" role="tab" aria-selected="false">Problem Solving</button>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <!-- Languages -->
+          <div class="skill-group spotlight-card reveal" data-category="languages">
+            <div class="skill-group__head">
+              <span class="skill-group__icon" aria-hidden="true">{ }</span>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">C++</span>
+              <span class="skill-chip">Java</span>
+              <span class="skill-chip">JavaScript</span>
+              <span class="skill-chip">TypeScript</span>
+            </div>
+          </div>
+
+          <!-- Frameworks & Data -->
+          <div class="skill-group spotlight-card reveal" data-category="frameworks">
+            <div class="skill-group__head">
+              <span class="skill-group__icon" aria-hidden="true">&#9881;</span>
+              <h3>Frameworks &amp; Data</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">LangChain</span>
+              <span class="skill-chip">LangGraph</span>
+              <span class="skill-chip">FastAPI</span>
+              <span class="skill-chip">Flask</span>
+              <span class="skill-chip">TensorFlow</span>
+              <span class="skill-chip">PyTorch</span>
+              <span class="skill-chip">scikit-learn</span>
+              <span class="skill-chip">XGBoost</span>
+              <span class="skill-chip">NumPy</span>
+              <span class="skill-chip">Pandas</span>
+              <span class="skill-chip">ReactJs</span>
+              <span class="skill-chip">Playwright</span>
+            </div>
+          </div>
+
+          <!-- Developer Tools & Cloud -->
+          <div class="skill-group spotlight-card reveal" data-category="cloud">
+            <div class="skill-group__head">
+              <span class="skill-group__icon" aria-hidden="true">&#9729;</span>
+              <h3>Developer Tools &amp; Cloud</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">Git</span>
+              <span class="skill-chip">AWS</span>
+              <span class="skill-chip">Azure</span>
+              <span class="skill-chip">Azure Databricks</span>
+              <span class="skill-chip">Microsoft Fabric</span>
+              <span class="skill-chip">Linux</span>
+              <span class="skill-chip">PostgreSQL</span>
+              <span class="skill-chip">MongoDB</span>
+              <span class="skill-chip">Amazon RDS</span>
+              <span class="skill-chip">FAISS</span>
+              <span class="skill-chip">ChromaDB</span>
+              <span class="skill-chip">Vector Databases</span>
+              <span class="skill-chip">MCP Servers</span>
+              <span class="skill-chip">REST APIs</span>
+              <span class="skill-chip">GraphQL</span>
+              <span class="skill-chip">Microservices</span>
+            </div>
+          </div>
+
+          <!-- CS Fundamentals & AI -->
+          <div class="skill-group spotlight-card reveal" data-category="fundamentals">
+            <div class="skill-group__head">
+              <span class="skill-group__icon" aria-hidden="true">&#9670;</span>
+              <h3>CS Fundamentals &amp; AI Paradigms</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">Generative AI</span>
+              <span class="skill-chip">Multi-Agent Systems</span>
+              <span class="skill-chip">RAG</span>
+              <span class="skill-chip">NLP</span>
+              <span class="skill-chip">Prompt Engineering</span>
+              <span class="skill-chip">CNN</span>
+              <span class="skill-chip">GCN</span>
+              <span class="skill-chip">LSTM</span>
+              <span class="skill-chip">Transformers</span>
+              <span class="skill-chip">DBMS</span>
+              <span class="skill-chip">Operating Systems</span>
+              <span class="skill-chip">Computer Networks</span>
+              <span class="skill-chip">Compiler Design</span>
+              <span class="skill-chip">Distributed Systems</span>
+              <span class="skill-chip">Real-time Systems</span>
+            </div>
+          </div>
+
+          <!-- Problem Solving -->
+          <div class="skill-group skill-group--wide spotlight-card reveal" data-category="dsa">
+            <div class="skill-group__head">
+              <span class="skill-group__icon" aria-hidden="true">&lambda;</span>
+              <h3>Problem Solving &amp; Algorithmic Rigor</h3>
+            </div>
+            <div class="dsa-banner">
+              <div>
+                <p class="dsa-banner__headline">Data Structures &amp; Algorithms &mdash; <strong>800+ Problems Solved on LeetCode</strong></p>
+                <p class="dsa-banner__sub">
+                  Strong foundation in graph algorithms, dynamic programming, trees, concurrency, and optimal time-space tradeoffs.
+                </p>
+              </div>
+              <div class="skill-chips">
+                <span class="skill-chip skill-chip--highlight">Data Structures &amp; Algorithms</span>
+                <span class="skill-chip skill-chip--highlight">800+ LeetCode Questions</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 // Academic &amp; Professional Credentials</span>
+          <h2 class="section-title">Education &amp; Certifications</h2>
+        </div>
+
+        <div class="credentials-grid">
+          <article class="credential-card spotlight-card reveal">
+            <div class="credential-card__top">
+              <span class="badge badge--accent">Education</span>
+              <span class="credential-card__date">2022 &ndash; 2026</span>
+            </div>
+            <h3 class="credential-card__title">Indian Institute of Information Technology, Guwahati</h3>
+            <p class="credential-card__sub">Bachelor of Technology, Computer Science and Engineering</p>
+            <div class="credential-card__meta">
+              <div class="cgpa-pill">
+                <span class="cgpa-pill__label">CGPA</span>
+                <strong class="cgpa-pill__val">7.21</strong>
+              </div>
+              <span class="credential-card__location">Guwahati, Assam, India</span>
+            </div>
+          </article>
+
+          <article class="credential-card spotlight-card reveal">
+            <div class="credential-card__top">
+              <span class="badge badge--emerald">Certification</span>
+              <span class="credential-card__date">Jan 2026</span>
+            </div>
+            <h3 class="credential-card__title">Artificial Intelligence &amp; Machine Learning</h3>
+            <p class="credential-card__sub">
+              Issued by <a href="https://www.maqsoftware.com" target="_blank" rel="noopener noreferrer" class="inline-link">MAQ Software</a>
+            </p>
+            <div class="tag-list">
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Deep Learning</span>
+              <span class="tag">LLMs</span>
+              <span class="tag">NLP</span>
+              <span class="tag">Agentic AI</span>
+              <span class="tag">Model Optimization</span>
+              <span class="tag">Statistics</span>
+              <span class="tag">Prompt Engineering</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <div class="contact-panel spotlight-card reveal">
+          <div class="contact-panel__info">
+            <span class="section-kicker">05 // Get In Touch</span>
+            <h2 class="contact-panel__title">Let&rsquo;s build intelligent systems together.</h2>
+            <p class="contact-panel__desc">
+              Open to discussing multi-agent AI architectures, ML engineering, backend systems, and challenging
+              software engineering problems.
+            </p>
+
+            <div class="contact-methods">
+              <button type="button" class="contact-item" data-copy="reddyhemanth261@gmail.com">
+                <span class="contact-item__label">Email (click to copy)</span>
+                <span class="contact-item__value">reddyhemanth261@gmail.com</span>
+              </button>
+
+              <a href="tel:+917995881607" class="contact-item">
+                <span class="contact-item__label">Phone</span>
+                <span class="contact-item__value">+91-7995881607</span>
+              </a>
+
+              <a href="https://github.com/Hemanth-Reddy-hue" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <span class="contact-item__label">GitHub</span>
+                <span class="contact-item__value">github.com/Hemanth-Reddy-hue</span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/hemanth-reddy-ba945825a/" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <span class="contact-item__label">LinkedIn</span>
+                <span class="contact-item__value">in/hemanth-reddy-ba945825a</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-panel__actions">
+            <a href="mailto:reddyhemanth261@gmail.com?subject=Hello%20Hemanth%20-%20Portfolio%20Inquiry" class="btn btn--primary btn--lg">
+              <span>Send an Email</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="./resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--lg">
+              <span>View Full Resume (PDF)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; <span id="currentYear">2026</span> N Hemanth Reddy. Built with semantic HTML, modern CSS &amp; vanilla JS.</p>
+      <div class="site-footer__links">
+        <a href="https://github.com/Hemanth-Reddy-hue" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/hemanth-reddy-ba945825a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="./resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Architecture Modal -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__dialog" role="document">
+      <div class="modal__header">
+        <div>
+          <span class="badge badge--accent" id="modalBadge">Architecture</span>
+          <h3 class="modal__title" id="modalTitle">Project Details</h3>
+        </div>
+        <button type="button" class="icon-btn" id="modalCloseBtn" aria-label="Close modal">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    Copied to clipboard
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
